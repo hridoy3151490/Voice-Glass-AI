@@ -1,0 +1,21 @@
+R_DEF: Internal format may change without notice
+local
+array com_google_android_gms_fonts_certs
+array com_google_android_gms_fonts_certs_dev
+array com_google_android_gms_fonts_certs_prod
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+drawable ic_mic_notification
+mipmap ic_launcher
+mipmap ic_launcher_round
+string accessibility_service_description
+string accessibility_service_label
+string app_name
+string mic_notification_channel_name
+string mic_notification_stop
+string mic_notification_text
+string mic_notification_title
+style Theme.VoiceGlass
+style Theme.VoiceGlass.Trampoline
+xml accessibility_service_config
+xml data_extraction_rules

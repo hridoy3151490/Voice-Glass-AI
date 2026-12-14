@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.voiceglass.app.core.speech.GeminiLiveProtocolTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-14T09:19:25" hostname="H-ROY" time="0.004">
+  <properties/>
+  <testcase name="redactedEndpoint_neverExposesApiKey" classname="com.voiceglass.app.core.speech.GeminiLiveProtocolTest" time="0.0"/>
+  <testcase name="parseServerMessage_handlesSetupInterimFinalGoAwayAndResumption" classname="com.voiceglass.app.core.speech.GeminiLiveProtocolTest" time="0.0"/>
+  <testcase name="buildSetupMessage_verbatimBnBd_matchesOfficialSchema" classname="com.voiceglass.app.core.speech.GeminiLiveProtocolTest" time="0.003"/>
+  <testcase name="buildSetupMessage_smartAutoWithResumption_disablesAutoVadAndSetsHandle" classname="com.voiceglass.app.core.speech.GeminiLiveProtocolTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

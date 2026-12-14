@@ -1,0 +1,218 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.voiceglass.app.debug"
+4    android:versionCode="1"
+5    android:versionName="1.0.0-debug" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="29"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:4:5-67
+11-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:5:5-79
+12-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:5:22-76
+13    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+13-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:6:5-71
+13-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:6:22-68
+14    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+14-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:7:5-77
+14-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:7:22-74
+15    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+15-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:8:5-88
+15-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:8:22-85
+16    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+16-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:9:5-77
+16-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:9:22-74
+17    <uses-permission android:name="android.permission.VIBRATE" />
+17-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:10:5-66
+17-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:10:22-63
+18
+19    <permission
+19-->[androidx.core:core:1.13.1] C:\Users\monir\.gradle\caches\transforms-4\54326f4b78a7e3981b8bd8dd93e7728f\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+20        android:name="com.voiceglass.app.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+20-->[androidx.core:core:1.13.1] C:\Users\monir\.gradle\caches\transforms-4\54326f4b78a7e3981b8bd8dd93e7728f\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+21        android:protectionLevel="signature" />
+21-->[androidx.core:core:1.13.1] C:\Users\monir\.gradle\caches\transforms-4\54326f4b78a7e3981b8bd8dd93e7728f\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+22
+23    <uses-permission android:name="com.voiceglass.app.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+23-->[androidx.core:core:1.13.1] C:\Users\monir\.gradle\caches\transforms-4\54326f4b78a7e3981b8bd8dd93e7728f\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+23-->[androidx.core:core:1.13.1] C:\Users\monir\.gradle\caches\transforms-4\54326f4b78a7e3981b8bd8dd93e7728f\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+24
+25    <application
+25-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:12:5-60:19
+26        android:name="com.voiceglass.app.VoiceGlassApp"
+26-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:13:9-38
+27        android:allowBackup="false"
+27-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:14:9-36
+28        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+28-->[androidx.core:core:1.13.1] C:\Users\monir\.gradle\caches\transforms-4\54326f4b78a7e3981b8bd8dd93e7728f\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+29        android:dataExtractionRules="@xml/data_extraction_rules"
+29-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:15:9-65
+30        android:debuggable="true"
+31        android:extractNativeLibs="false"
+32        android:fullBackupContent="false"
+32-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:16:9-42
+33        android:icon="@mipmap/ic_launcher"
+33-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:17:9-43
+34        android:label="@string/app_name"
+34-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:18:9-41
+35        android:roundIcon="@mipmap/ic_launcher_round"
+35-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:19:9-54
+36        android:supportsRtl="true"
+36-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:20:9-35
+37        android:theme="@style/Theme.VoiceGlass" >
+37-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:21:9-48
+38        <activity
+38-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:23:9-31:20
+39            android:name="com.voiceglass.app.MainActivity"
+39-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:24:13-41
+40            android:exported="true"
+40-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:25:13-36
+41            android:windowSoftInputMode="adjustResize" >
+41-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:26:13-55
+42            <intent-filter>
+42-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:27:13-30:29
+43                <action android:name="android.intent.action.MAIN" />
+43-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:28:17-69
+43-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:28:25-66
+44
+45                <category android:name="android.intent.category.LAUNCHER" />
+45-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:29:17-77
+45-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:29:27-74
+46            </intent-filter>
+47        </activity>
+48        <activity
+48-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:33:9-40:66
+49            android:name="com.voiceglass.app.core.service.MicTrampolineActivity"
+49-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:34:13-63
+50            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
+50-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:35:13-115
+51            android:excludeFromRecents="true"
+51-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:36:13-46
+52            android:exported="false"
+52-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:37:13-37
+53            android:noHistory="true"
+53-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:38:13-37
+54            android:taskAffinity=""
+54-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:39:13-36
+55            android:theme="@style/Theme.VoiceGlass.Trampoline" />
+55-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:40:13-63
+56
+57        <service
+57-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:42:9-45:58
+58            android:name="com.voiceglass.app.core.service.MicCaptureForegroundService"
+58-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:43:13-69
+59            android:exported="false"
+59-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:44:13-37
+60            android:foregroundServiceType="microphone" />
+60-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:45:13-55
+61        <service
+61-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:47:9-58:19
+62            android:name="com.voiceglass.app.core.service.VoiceGlassAccessibilityService"
+62-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:48:13-72
+63            android:exported="false"
+63-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:49:13-37
+64            android:label="@string/accessibility_service_label"
+64-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:50:13-64
+65            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
+65-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:51:13-79
+66            <intent-filter>
+66-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:52:13-54:29
+67                <action android:name="android.accessibilityservice.AccessibilityService" />
+67-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:53:17-92
+67-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:53:25-89
+68            </intent-filter>
+69
+70            <meta-data
+70-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:55:13-57:72
+71                android:name="android.accessibilityservice"
+71-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:56:17-60
+72                android:resource="@xml/accessibility_service_config" />
+72-->D:\My Project\VoiceGlass\app\src\main\AndroidManifest.xml:57:17-69
+73        </service>
+74
+75        <activity
+75-->[androidx.compose.ui:ui-tooling-android:1.6.8] C:\Users\monir\.gradle\caches\transforms-4\2223d10cb8df313197081e895fcd65c9\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+76            android:name="androidx.compose.ui.tooling.PreviewActivity"
+76-->[androidx.compose.ui:ui-tooling-android:1.6.8] C:\Users\monir\.gradle\caches\transforms-4\2223d10cb8df313197081e895fcd65c9\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+77            android:exported="true" />
+77-->[androidx.compose.ui:ui-tooling-android:1.6.8] C:\Users\monir\.gradle\caches\transforms-4\2223d10cb8df313197081e895fcd65c9\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+78
+79        <provider
+79-->[androidx.emoji2:emoji2:1.3.0] C:\Users\monir\.gradle\caches\transforms-4\b9a72a1125bdd3ec849e6e7ec5ed0438\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+80            android:name="androidx.startup.InitializationProvider"
+80-->[androidx.emoji2:emoji2:1.3.0] C:\Users\monir\.gradle\caches\transforms-4\b9a72a1125bdd3ec849e6e7ec5ed0438\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+81            android:authorities="com.voiceglass.app.debug.androidx-startup"
+81-->[androidx.emoji2:emoji2:1.3.0] C:\Users\monir\.gradle\caches\transforms-4\b9a72a1125bdd3ec849e6e7ec5ed0438\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+82            android:exported="false" >
+82-->[androidx.emoji2:emoji2:1.3.0] C:\Users\monir\.gradle\caches\transforms-4\b9a72a1125bdd3ec849e6e7ec5ed0438\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+83            <meta-data
+83-->[androidx.emoji2:emoji2:1.3.0] C:\Users\monir\.gradle\caches\transforms-4\b9a72a1125bdd3ec849e6e7ec5ed0438\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+84                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+84-->[androidx.emoji2:emoji2:1.3.0] C:\Users\monir\.gradle\caches\transforms-4\b9a72a1125bdd3ec849e6e7ec5ed0438\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+85                android:value="androidx.startup" />
+85-->[androidx.emoji2:emoji2:1.3.0] C:\Users\monir\.gradle\caches\transforms-4\b9a72a1125bdd3ec849e6e7ec5ed0438\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+86            <meta-data
+86-->[androidx.lifecycle:lifecycle-process:2.8.4] C:\Users\monir\.gradle\caches\transforms-4\46124927b9572592046d3cda10e1ec14\transformed\lifecycle-process-2.8.4\AndroidManifest.xml:29:13-31:52
+87                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+87-->[androidx.lifecycle:lifecycle-process:2.8.4] C:\Users\monir\.gradle\caches\transforms-4\46124927b9572592046d3cda10e1ec14\transformed\lifecycle-process-2.8.4\AndroidManifest.xml:30:17-78
+88                android:value="androidx.startup" />
+88-->[androidx.lifecycle:lifecycle-process:2.8.4] C:\Users\monir\.gradle\caches\transforms-4\46124927b9572592046d3cda10e1ec14\transformed\lifecycle-process-2.8.4\AndroidManifest.xml:31:17-49
+89            <meta-data
+89-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\monir\.gradle\caches\transforms-4\e99f75d49c31ad2d8f10378730a81419\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+90                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+90-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\monir\.gradle\caches\transforms-4\e99f75d49c31ad2d8f10378730a81419\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+91                android:value="androidx.startup" />
+91-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\monir\.gradle\caches\transforms-4\e99f75d49c31ad2d8f10378730a81419\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+92        </provider>
+93
+94        <activity
+94-->[androidx.compose.ui:ui-test-manifest:1.6.8] C:\Users\monir\.gradle\caches\transforms-4\0189ee864167440cc176b9448905001c\transformed\ui-test-manifest-1.6.8\AndroidManifest.xml:23:9-25:39
+95            android:name="androidx.activity.ComponentActivity"
+95-->[androidx.compose.ui:ui-test-manifest:1.6.8] C:\Users\monir\.gradle\caches\transforms-4\0189ee864167440cc176b9448905001c\transformed\ui-test-manifest-1.6.8\AndroidManifest.xml:24:13-63
+96            android:exported="true" />
+96-->[androidx.compose.ui:ui-test-manifest:1.6.8] C:\Users\monir\.gradle\caches\transforms-4\0189ee864167440cc176b9448905001c\transformed\ui-test-manifest-1.6.8\AndroidManifest.xml:25:13-36
+97
+98        <receiver
+98-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\monir\.gradle\caches\transforms-4\e99f75d49c31ad2d8f10378730a81419\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+99            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+99-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\monir\.gradle\caches\transforms-4\e99f75d49c31ad2d8f10378730a81419\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+100            android:directBootAware="false"
+100-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\monir\.gradle\caches\transforms-4\e99f75d49c31ad2d8f10378730a81419\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+101            android:enabled="true"
+101-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\monir\.gradle\caches\transforms-4\e99f75d49c31ad2d8f10378730a81419\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+102            android:exported="true"
+102-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\monir\.gradle\caches\transforms-4\e99f75d49c31ad2d8f10378730a81419\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+103            android:permission="android.permission.DUMP" >
+103-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\monir\.gradle\caches\transforms-4\e99f75d49c31ad2d8f10378730a81419\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+104            <intent-filter>
+104-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\monir\.gradle\caches\transforms-4\e99f75d49c31ad2d8f10378730a81419\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+105                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+105-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\monir\.gradle\caches\transforms-4\e99f75d49c31ad2d8f10378730a81419\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+105-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\monir\.gradle\caches\transforms-4\e99f75d49c31ad2d8f10378730a81419\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+106            </intent-filter>
+107            <intent-filter>
+107-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\monir\.gradle\caches\transforms-4\e99f75d49c31ad2d8f10378730a81419\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+108                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+108-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\monir\.gradle\caches\transforms-4\e99f75d49c31ad2d8f10378730a81419\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+108-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\monir\.gradle\caches\transforms-4\e99f75d49c31ad2d8f10378730a81419\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+109            </intent-filter>
+110            <intent-filter>
+110-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\monir\.gradle\caches\transforms-4\e99f75d49c31ad2d8f10378730a81419\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+111                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+111-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\monir\.gradle\caches\transforms-4\e99f75d49c31ad2d8f10378730a81419\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+111-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\monir\.gradle\caches\transforms-4\e99f75d49c31ad2d8f10378730a81419\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+112            </intent-filter>
+113            <intent-filter>
+113-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\monir\.gradle\caches\transforms-4\e99f75d49c31ad2d8f10378730a81419\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+114                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+114-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\monir\.gradle\caches\transforms-4\e99f75d49c31ad2d8f10378730a81419\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+114-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\monir\.gradle\caches\transforms-4\e99f75d49c31ad2d8f10378730a81419\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+115            </intent-filter>
+116        </receiver>
+117    </application>
+118
+119</manifest>

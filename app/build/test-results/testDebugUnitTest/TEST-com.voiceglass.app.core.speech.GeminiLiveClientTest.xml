@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.voiceglass.app.core.speech.GeminiLiveClientTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-14T09:19:24" hostname="H-ROY" time="0.777">
+  <properties/>
+  <testcase name="smartMode_sendsActivityStartAndActivityEndAroundAudio" classname="com.voiceglass.app.core.speech.GeminiLiveClientTest" time="0.495"/>
+  <testcase name="buffersAudioUntilSetupComplete_andReconnectsWithHandleOnGoAway" classname="com.voiceglass.app.core.speech.GeminiLiveClientTest" time="0.281"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

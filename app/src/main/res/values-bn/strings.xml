@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">VoiceGlass</string>
+    <string name="accessibility_service_label">VoiceGlass ভয়েস ইনপুট</string>
+    <string name="accessibility_service_description">Gboard-এর উপরে ভাসমান মাইক বোতাম দেখায় এবং ফোকাস করা টেক্সট বক্সে রিয়েল-টাইম ভয়েস-টু-টেক্সট লিখে দেয়। পাসওয়ার্ড ফিল্ড কখনো পড়া বা লেখা হয় না।</string>
+    <string name="mic_notification_channel_name">ভয়েস রেকর্ডিং স্ট্যাটাস</string>
+    <string name="mic_notification_title">VoiceGlass শুনছে…</string>
+    <string name="mic_notification_text">অডিও সরাসরি Google Gemini Live API-তে স্ট্রিম হচ্ছে।</string>
+    <string name="mic_notification_stop">বন্ধ করুন</string>
+</resources>
